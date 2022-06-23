@@ -1,3 +1,5 @@
+Implementation of an n-dimensional array, mainly for the purpose of offsetting and storing arrays with a variable-length array of indices. Mirrors Kera's usage of numpy arrays for storing networks. 
+
 ## Macros
 
 - `ND_TYPE`: abstract data type defining the type of data to store. Can only be defined once; define this in the class that uses ndarrays.&#x20;
