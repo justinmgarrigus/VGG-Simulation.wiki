@@ -1,4 +1,4 @@
-Implementation of an n-dimensional array, mainly for the purpose of offsetting and storing arrays with a variable-length array of indices. Mirrors Kera's usage of numpy arrays for storing networks. 
+Implementation of an n-dimensional array, mainly for the purpose of offsetting and storing arrays with a variable-length list of indices. Mirrors Kera's usage of numpy arrays for storing networks. 
 
 ## Macros
 
